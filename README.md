@@ -54,3 +54,9 @@ magento-module-amre-arcade/
 ├── LICENSE
 ├── README.md
 └── registration.php
+```
+
+## Lisensi & Status Hukum
+Modul ini beroperasi di bawah **Lisensi Perangkat Lunak Eksklusif Eckohaus**.
+
+> **Pemberitahuan Hukum:** Pengaturan struktural dan skema arsitektur untuk repositori ini terkait dengan pengajuan pendaftaran kode perangkat lunak formal di **Kantor Hak Cipta Amerika Serikat (USCO)**. Visibilitas publik dipertahankan demi transparansi ekosistem. Distribusi ulang, replikasi, atau penerapan komersial yang tidak sah dilarang; lihat `LICENSE` untuk ketentuan lengkap.
